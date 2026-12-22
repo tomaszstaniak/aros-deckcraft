@@ -4,19 +4,19 @@ An AROS port of [DeckCraft](https://github.com/storytold/deckcraft), a presentat
 
 ## Download and run
 
-[Download 0.18.1](https://github.com/tomaszstaniak/aros-deckcraft/releases/tag/v0.18.1) for one of these systems, or install `deckcraft` with arospkg:
+[Download 0.18.1 (revision 2)](https://github.com/tomaszstaniak/aros-deckcraft/releases/tag/v0.18.1-r2) for one of these systems, or install `deckcraft` with arospkg:
 
 | Package | System |
 |---|---|
-| `DeckCraft-0.18.1-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
-| `DeckCraft-0.18.1-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-06 or later) |
-| `DeckCraft-0.18.1-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (mainline nightly 2026-11-06 or later) |
+| `DeckCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip` | AROS x86_64, ABIv11 distributions |
+| `DeckCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip` | AROS x86_64, mainline ABIv1 (nightly 2026-11-24 or later) |
+| `DeckCraft-0.18.1-r2-aros-aarch64-abiv1-raspi.zip` | AROS on Raspberry Pi, AArch64 ABIv1 (nightly 2026-11-24 or later) |
 
 Each package runs only on the system it was built for and includes DeckCraft and `deckcraft-cli`. Unpack the archive anywhere writable and double-click the DeckCraft icon; from a Shell, run `DeckCraft [file]`. The program takes the stack it needs itself. `ReadMe.txt` in the drawer describes installation, the command line, the clipboard and the interface renderer.
 
 ## Known limitations
 
-Media in presentations plays without sound, and there is no printing (export to PDF instead), no file drops, no formatted clipboard content and no Presenter View on a second display. Changes of the whole window (scrolling, zooming) redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](docs/releases/v0.18.1.md) list the rest.
+Media in presentations plays without sound, and there is no printing (export to PDF instead), no file drops, no formatted clipboard content and no Presenter View on a second display. Changes of the whole window (scrolling, zooming) redraw all of it and follow with a delay on slow machines and in emulators. The Raspberry Pi build was tested only in an emulator. The [release notes](packaging/RELEASE-NOTES.md) list the rest.
 
 ## Build from source
 
